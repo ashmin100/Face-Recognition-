@@ -1,0 +1,77 @@
+{
+  "enabled": true,
+  "threshold": 0.5,
+  "admin_password_hash": "114663ab194edcb3f61d409883ce4ae6c3c2f9854194095a5385011d15becbef",
+  "toggle_history": [
+    {
+      "timestamp": "2026-01-05T08:15:11.874094",
+      "enabled": false,
+      "changed_from": false
+    },
+    {
+      "timestamp": "2026-01-05T08:15:19.337552",
+      "enabled": true,
+      "changed_from": false
+    },
+    {
+      "timestamp": "2026-01-05T08:50:45.916810",
+      "enabled": false,
+      "changed_from": true
+    },
+    {
+      "timestamp": "2026-01-05T08:51:06.161613",
+      "enabled": true,
+      "changed_from": false
+    },
+    {
+      "timestamp": "2026-01-05T08:51:19.507096",
+      "enabled": false,
+      "changed_from": true
+    },
+    {
+      "timestamp": "2026-01-05T08:51:29.735739",
+      "enabled": true,
+      "changed_from": false
+    },
+    {
+      "timestamp": "2026-01-05T08:55:21.944628",
+      "enabled": false,
+      "changed_from": true
+    },
+    {
+      "timestamp": "2026-01-05T10:08:19.515009",
+      "enabled": true,
+      "changed_from": false
+    },
+    {
+      "timestamp": "2026-01-05T10:23:02.913248",
+      "enabled": false,
+      "changed_from": true
+    },
+    {
+      "timestamp": "2026-01-05T10:29:34.651033",
+      "enabled": true,
+      "changed_from": false
+    },
+    {
+      "timestamp": "2026-01-05T10:46:23.839629",
+      "enabled": false,
+      "changed_from": true
+    },
+    {
+      "timestamp": "2026-01-05T10:46:33.427575",
+      "enabled": true,
+      "changed_from": false
+    },
+    {
+      "timestamp": "2026-01-05T10:48:40.713919",
+      "enabled": false,
+      "changed_from": true
+    },
+    {
+      "timestamp": "2026-01-05T10:48:43.828355",
+      "enabled": true,
+      "changed_from": false
+    }
+  ]
+}
